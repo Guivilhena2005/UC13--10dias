@@ -5,7 +5,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Portfólio pessoal de Luiz Guilherme, estudante de Análise e Desenvolvimento de Sistemas e Técnico em Informática.">
+    <meta name="description" content="Portfólio de Luiz Guilherme, estudante de Análise e Desenvolvimento de Sistemas e Técnico em Informática.">
     <title>Portfólio | Luiz Guilherme</title>
 </head>
 
@@ -41,7 +41,7 @@
             <p>
                 Tenho interesse por tecnologia, desenvolvimento de
                 software e infraestrutura. Gosto de aprender na
-                prática, desenvolver projetos e conhecer novas
+                prática, desenvolver projetos e explorar novas
                 ferramentas e tecnologias.
             </p>
         </section>
@@ -110,9 +110,9 @@
                      height="400">
 
                 <p>
-                    Projeto de um site pensado para ajudar
-                    microempreendedores a dar os primeiros passos
-                    na organização de seus negócios.
+                    Site pensado para ajudar microempreendedores
+                    a dar os primeiros passos na organização
+                    de seus negócios.
                 </p>
             </article>
 
@@ -120,12 +120,12 @@
                 <h3>JogoNASA</h3>
 
                 <img src="img/projetos/JogoNasa.jpeg"
-                     alt="Imagem do projeto JogoNASA"
+                     alt="Imagem do jogo JogoNASA"
                      width="600"
                      height="400">
 
                 <p>
-                    Jogo com temática espacial, no qual o desafio
+                    Jogo com temática espacial no qual o desafio
                     é sobreviver em Marte.
                 </p>
             </article>
@@ -147,6 +147,7 @@
                 <li>Aula 02 - Organização semântica da página.</li>
                 <li>Aula 03 - Planejamento e wireframe do portfólio.</li>
                 <li>Aula 04 - Conteúdo, imagens e links.</li>
+                <li>Aula 05 - Formulários HTML.</li>
             </ul>
         </section>
 
@@ -154,9 +155,61 @@
             <h2>Entre em contato</h2>
 
             <p>
-                Você pode conhecer mais sobre meus estudos e projetos
-                através dos meus perfis:
+                Tem alguma dúvida, sugestão ou interesse em conversar
+                sobre tecnologia e projetos? Utilize o formulário abaixo.
             </p>
+
+            <form method="post">
+
+                <fieldset>
+                    <legend>Formulário de contato</legend>
+
+                    <div>
+                        <label for="nome">Nome completo</label>
+                        <input type="text"
+                               id="nome"
+                               name="nome"
+                               required
+                               minlength="3">
+                    </div>
+
+                    <div>
+                        <label for="email">E-mail</label>
+                        <input type="email"
+                               id="email"
+                               name="email"
+                               required>
+                    </div>
+
+                    <div>
+                        <label for="assunto">Assunto</label>
+
+                        <select id="assunto" name="assunto" required>
+                            <option value="">Selecione um assunto</option>
+                            <option value="projetos">Projetos</option>
+                            <option value="tecnologia">Tecnologia</option>
+                            <option value="oportunidades">Oportunidades</option>
+                            <option value="outros">Outros assuntos</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem"
+                                  name="mensagem"
+                                  rows="5"
+                                  minlength="10"
+                                  maxlength="500"
+                                  required></textarea>
+                    </div>
+
+                    <button type="submit">Enviar mensagem</button>
+
+                </fieldset>
+
+            </form>
+
+            <h3>Outros canais</h3>
 
             <ul>
                 <li>
