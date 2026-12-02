@@ -1,0 +1,108 @@
+
+/* CORES DO SITE */
+:root {
+    --cor-primaria: #2563EB;
+    --cor-secundaria: #172554;
+    --cor-fundo: #0F172A;
+    --cor-destaque: #1E293B;
+    --cor-texto: #E2E8F0;
+}
+
+/* CONFIGURAÇÃO GERAL */
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    margin: 0;
+}
+
+/* CABEÇALHO */
+header {
+    background-color: var(--cor-secundaria);
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* MENU */
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 10px;
+    font-weight: bold;
+}
+
+/* LINKS */
+a {
+    color: var(--cor-primaria);
+}
+
+/* CONTEÚDO */
+main {
+    padding: 20px;
+}
+
+section {
+    background-color: var(--cor-destaque);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+}
+
+/* TÍTULOS */
+h1, h2, h3 {
+    font-family: Arial, sans-serif;
+}
+
+h2 {
+    color: var(--cor-primaria);
+}
+
+/* PROJETOS */
+.projeto {
+    background-color: var(--cor-secundaria);
+    padding: 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+}
+
+.projeto h3 {
+    color: var(--cor-primaria);
+}
+
+/* IMAGENS */
+img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
+
+/* FORMULÁRIO */
+#contato input,
+#contato select,
+#contato textarea {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid var(--cor-primaria);
+    border-radius: 5px;
+}
+
+/* BOTÃO */
+button {
+    background-color: var(--cor-primaria);
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* RODAPÉ */
+footer {
+    background-color: var(--cor-secundaria);
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
