@@ -1,23 +1,18 @@
-
-/* ===== CORES DO SITE ===== */
+/* ===== CORES DO PORTFÓLIO ===== */
 
 :root {
     --cor-primaria: #3B82F6;
+    --cor-primaria-escura: #2563EB;
     --cor-secundaria: #172554;
     --cor-fundo: #0F172A;
     --cor-cartao: #1E293B;
     --cor-borda: #334155;
     --cor-texto: #E2E8F0;
+    --cor-texto-suave: #94A3B8;
 }
 
 
 /* ===== CONFIGURAÇÃO GERAL ===== */
-
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
 
 body {
     font-family: Arial, sans-serif;
@@ -26,235 +21,183 @@ body {
     line-height: 1.6;
 }
 
-img {
-    max-width: 100%;
-    height: auto;
-}
-
-
-/* ===== CONTAINER ===== */
-
-.container {
-    max-width: 1200px;
-    margin: 0 auto;
-    padding: 0 16px;
-}
-
-
-/* ===== CABEÇALHO ===== */
-
-header {
-    background-color: var(--cor-secundaria);
-    padding: 16px 0;
-}
-
-header .container {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 8px 24px;
-}
-
-.marca h1 {
-    color: white;
-}
-
-.marca p {
-    color: #BFDBFE;
-}
-
-nav ul {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    list-style: none;
-}
-
-nav a {
-    color: white;
-    text-decoration: none;
-    font-weight: bold;
-}
-
-
-/* ===== SEÇÕES ===== */
-
-main section {
-    padding: 48px 0;
-}
-
-section h2 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     color: var(--cor-primaria);
-    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+strong {
+    font-weight: 700;
 }
 
 section p {
-    margin-bottom: 12px;
+    color: var(--cor-texto);
 }
 
 
-/* ===== HERO ===== */
+/* ===== BARRA DE NAVEGAÇÃO ===== */
 
-.hero {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 32px;
+.navbar-portfolio {
+    background-color: var(--cor-secundaria);
 }
 
-.hero-texto,
-.hero-imagem {
-    flex: 1 1 300px;
-    min-width: 0;
+.navbar-portfolio .navbar-brand {
+    color: #ffffff;
+    font-weight: 700;
 }
 
-.hero-texto h2 {
-    font-size: 32px;
+.marca-subtitulo {
+    display: block;
+    color: #BFDBFE;
+    font-size: 0.75rem;
+    font-weight: 400;
 }
 
-.hero-texto p {
-    margin: 12px 0 20px;
+.navbar-portfolio .nav-link {
+    color: #ffffff;
+}
+
+.navbar-portfolio .nav-link:hover,
+.navbar-portfolio .nav-link:focus {
+    color: var(--cor-primaria);
+}
+
+
+/* ===== BOTÃO PRINCIPAL ===== */
+
+.btn-primary {
+    --bs-btn-bg: var(--cor-primaria);
+    --bs-btn-border-color: var(--cor-primaria);
+    --bs-btn-hover-bg: var(--cor-primaria-escura);
+    --bs-btn-hover-border-color: var(--cor-primaria-escura);
+    --bs-btn-active-bg: var(--cor-primaria-escura);
+    --bs-btn-active-border-color: var(--cor-primaria-escura);
+}
+
+
+/* ===== SEÇÃO PRINCIPAL ===== */
+
+.secao-hero {
+    background-color: var(--cor-secundaria);
+}
+
+.titulo-hero {
+    color: #ffffff;
+    font-size: 2.25rem;
+    margin-bottom: 1rem;
 }
 
 .destaque {
-    color: var(--cor-primaria);
-    font-weight: bold;
+    color: #93C5FD;
+    font-weight: 700;
 }
 
-.hero-texto a {
-    display: inline-block;
-    background-color: var(--cor-primaria);
-    color: white;
-    text-decoration: none;
-    padding: 12px 20px;
-    border-radius: 8px;
-}
-
-.hero-imagem img {
-    border-radius: 16px;
+.imagem-hero {
     border: 1px solid var(--cor-borda);
 }
 
-.hero-imagem p {
-    color: #94A3B8;
-    font-size: 14px;
-    margin-top: 8px;
+.legenda-imagem {
+    color: var(--cor-texto-suave);
+    font-size: 0.875rem;
+}
+
+
+/* ===== TÍTULOS DAS SEÇÕES ===== */
+
+.titulo-secao {
+    color: var(--cor-primaria);
 }
 
 
 /* ===== CARTÕES ===== */
 
-.cartoes {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    list-style: none;
-    padding-left: 0;
-    margin-top: 24px;
-}
-
 .cartao {
-    flex: 1 1 240px;
     background-color: var(--cor-cartao);
     border: 1px solid var(--cor-borda);
     border-radius: 12px;
-    padding: 20px;
+    color: var(--cor-texto);
 }
 
-.cartao h3 {
+.cartao .card-title {
     color: var(--cor-primaria);
-    margin-bottom: 10px;
+}
+
+.cartao .card-text {
+    color: var(--cor-texto);
 }
 
 
-/* ===== PROJETOS ===== */
+/* ===== IMAGENS DOS PROJETOS ===== */
 
-.galeria {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 16px;
-    margin-top: 24px;
-}
-
-.projeto {
-    flex: 1 1 280px;
-    min-width: 0;
-}
-
-.projeto img {
+.imagem-projeto {
     width: 100%;
-    border-radius: 8px;
-    margin-bottom: 12px;
+    height: 220px;
+    object-fit: cover;
 }
 
 
 /* ===== JORNADA DE APRENDIZADO ===== */
 
-.lista-aulas {
-    padding-left: 24px;
-    margin-top: 16px;
-}
-
 .lista-aulas li {
-    margin-bottom: 8px;
+    background-color: var(--cor-cartao);
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    margin-bottom: 0.75rem;
+    padding: 0.75rem 1rem;
 }
 
 
 /* ===== FORMULÁRIO ===== */
 
-form {
-    max-width: 600px;
-    margin-top: 24px;
+.formulario-contato {
+    max-width: 700px;
+    margin-top: 1.5rem;
 }
 
-fieldset {
-    border: 1px solid var(--cor-borda);
-    border-radius: 8px;
-    padding: 20px;
-}
-
-legend {
+.legenda-formulario {
     color: var(--cor-primaria);
-    padding: 0 8px;
-    font-weight: bold;
+    font-weight: 700;
+    padding: 0 0.5rem;
 }
 
-form div {
-    margin-bottom: 16px;
-}
-
-label {
-    display: block;
-    font-weight: bold;
-    margin-bottom: 4px;
-}
-
-input,
-select,
-textarea {
-    width: 100%;
-    padding: 10px 12px;
+.formulario-contato fieldset {
     border: 1px solid var(--cor-borda);
-    border-radius: 8px;
-    background-color: var(--cor-fundo);
+    border-radius: 10px;
+    padding: 1.25rem;
+}
+
+.formulario-contato .form-label {
     color: var(--cor-texto);
-    font: inherit;
+    font-weight: 600;
 }
 
-textarea {
-    resize: vertical;
+.formulario-contato .form-control,
+.formulario-contato .form-select {
+    background-color: var(--cor-cartao);
+    border-color: var(--cor-borda);
+    color: var(--cor-texto);
 }
 
-button {
-    padding: 12px 24px;
-    border: none;
-    border-radius: 8px;
-    background-color: var(--cor-primaria);
-    color: white;
-    font: inherit;
-    font-weight: bold;
-    cursor: pointer;
+.formulario-contato .form-control:focus,
+.formulario-contato .form-select:focus {
+    background-color: var(--cor-cartao);
+    border-color: var(--cor-primaria);
+    color: var(--cor-texto);
+    box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.2);
+}
+
+.formulario-contato .form-control::placeholder {
+    color: var(--cor-texto-suave);
+}
+
+.alerta-contato {
+    max-width: 700px;
+    margin-top: 1.5rem;
 }
 
 
@@ -262,27 +205,11 @@ button {
 
 footer {
     background-color: var(--cor-secundaria);
-    padding: 32px 0;
+    color: #ffffff;
 }
 
-footer .container {
-    display: flex;
-    justify-content: space-between;
-    flex-wrap: wrap;
-    gap: 24px;
-}
-
-.rodape-coluna {
-    flex: 1 1 200px;
-}
-
-.rodape-coluna h3 {
-    color: white;
-    margin-bottom: 12px;
-}
-
-footer ul {
-    list-style: none;
+footer h2 {
+    color: #ffffff;
 }
 
 footer a {
@@ -290,9 +217,13 @@ footer a {
     text-decoration: none;
 }
 
+footer a:hover,
+footer a:focus {
+    color: #ffffff;
+    text-decoration: underline;
+}
+
 .copyright {
-    text-align: center;
     border-top: 1px solid var(--cor-borda);
-    margin-top: 24px;
-    padding: 20px 16px 0;
+    color: var(--cor-texto-suave);
 }

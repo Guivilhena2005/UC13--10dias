@@ -1,177 +1,347 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <meta name="description" content="Portfólio de Luiz Guilherme, estudante de tecnologia e desenvolvedor em formação.">
+
     <title>Portfólio | Luiz Guilherme</title>
 
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet"
+          integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+          crossorigin="anonymous">
+
+    <!-- CSS próprio -->
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
+    <!-- CABEÇALHO E MENU -->
     <header>
-        <div class="container">
-            <div class="marca">
-                <h1>Luiz Guilherme</h1>
-                <p>Desenvolvedor em formação</p>
-            </div>
+        <nav class="navbar navbar-expand-md navbar-dark navbar-portfolio">
+            <div class="container">
 
-            <nav>
-                <ul>
-                    <li><a href="#sobre">Sobre</a></li>
-                    <li><a href="#formacao">Formação</a></li>
-                    <li><a href="#conhecimentos">Conhecimentos</a></li>
-                    <li><a href="#projetos">Projetos</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </nav>
-        </div>
+                <a class="navbar-brand" href="#sobre">
+                    Luiz Guilherme
+                    <span class="marca-subtitulo">Desenvolvedor em formação</span>
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#menu-principal"
+                        aria-controls="menu-principal"
+                        aria-expanded="false"
+                        aria-label="Abrir o menu">
+
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu-principal">
+                    <ul class="navbar-nav ms-auto">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#sobre">Sobre</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#formacao">Formação</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#conhecimentos">Conhecimentos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#projetos">Projetos</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="#contato">Contato</a>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
     </header>
 
     <main>
 
-        <section id="sobre">
-            <div class="container hero">
+        <!-- SOBRE MIM -->
+        <section id="sobre" class="py-5 secao-hero">
+            <div class="container">
 
-                <div class="hero-texto">
-                    <p class="destaque">Bem-vindo ao meu portfólio</p>
+                <div class="row align-items-center g-4">
 
-                    <h2>Transformando aprendizado em projetos.</h2>
+                    <div class="col-12 col-md-6">
 
-                    <p>
-                        Olá! Sou Luiz Guilherme, estudante de Análise e
-                        Desenvolvimento de Sistemas e Técnico em Informática.
-                    </p>
+                        <p class="destaque">
+                            Bem-vindo ao meu portfólio
+                        </p>
 
-                    <p>
-                        Tenho interesse por desenvolvimento de software,
-                        programação e infraestrutura. Aqui compartilho
-                        alguns projetos e minha evolução na área de tecnologia.
-                    </p>
+                        <h1 class="titulo-hero">
+                            Transformando aprendizado em projetos.
+                        </h1>
 
-                    <a href="#projetos">Conheça meus projetos</a>
-                </div>
+                        <p class="lead">
+                            Olá! Sou Luiz Guilherme, estudante de Análise e
+                            Desenvolvimento de Sistemas e Técnico em Informática.
+                        </p>
 
-                <div class="hero-imagem">
-                    <img src="img/projetos/JogoNasa.jpeg"
-                         alt="Arte do JogoNASA, projeto com temática de sobrevivência em Marte">
-                    <p>Um dos projetos desenvolvidos durante meus estudos.</p>
+                        <p>
+                            Tenho interesse por desenvolvimento de software,
+                            programação e infraestrutura. Aqui compartilho
+                            alguns projetos e minha evolução na área de tecnologia.
+                        </p>
+
+                        <a href="#projetos" class="btn btn-primary btn-lg">
+                            Conheça meus projetos
+                        </a>
+
+                    </div>
+
+                    <div class="col-12 col-md-6">
+
+                        <img src="img/projetos/JogoNasa.jpeg"
+                             alt="Arte do JogoNASA, projeto com temática de sobrevivência em Marte"
+                             class="img-fluid rounded-4 imagem-hero">
+
+                        <p class="legenda-imagem mt-2">
+                            Um dos projetos desenvolvidos durante meus estudos.
+                        </p>
+
+                    </div>
+
                 </div>
 
             </div>
         </section>
 
-        <section id="formacao">
+        <!-- FORMAÇÃO -->
+        <section id="formacao" class="py-5">
             <div class="container">
-                <h2>Formação</h2>
 
-                <div class="cartoes">
-                    <article class="cartao">
-                        <h3>Análise e Desenvolvimento de Sistemas</h3>
-                        <p>Graduação em andamento na UNA.</p>
-                    </article>
+                <h2 class="titulo-secao mb-4">Formação</h2>
 
-                    <article class="cartao">
-                        <h3>Técnico em Informática</h3>
-                        <p>Formação técnica pelo SENAC.</p>
-                    </article>
+                <div class="row g-4">
+
+                    <div class="col-12 col-md-6">
+                        <article class="card cartao h-100">
+
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Análise e Desenvolvimento de Sistemas
+                                </h3>
+
+                                <p class="card-text">
+                                    Graduação em andamento na UNA.
+                                </p>
+                            </div>
+
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6">
+                        <article class="card cartao h-100">
+
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Técnico em Informática
+                                </h3>
+
+                                <p class="card-text">
+                                    Formação técnica pelo SENAC.
+                                </p>
+                            </div>
+
+                        </article>
+                    </div>
+
                 </div>
+
             </div>
         </section>
 
-        <section id="conhecimentos">
+        <!-- CONHECIMENTOS -->
+        <section id="conhecimentos" class="py-5">
             <div class="container">
-                <h2>Conhecimentos e estudos</h2>
+
+                <h2 class="titulo-secao mb-3">
+                    Conhecimentos e estudos
+                </h2>
 
                 <p>
                     Estou desenvolvendo conhecimentos em diferentes
                     áreas da tecnologia:
                 </p>
 
-                <ul class="cartoes">
-                    <li class="cartao">
-                        <h3>Desenvolvimento Web</h3>
-                        <p>HTML e criação de páginas para a internet.</p>
-                    </li>
+                <div class="row g-4 mt-1">
 
-                    <li class="cartao">
-                        <h3>Programação</h3>
-                        <p>Java, Programação Orientada a Objetos e Python.</p>
-                    </li>
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <article class="card cartao h-100">
 
-                    <li class="cartao">
-                        <h3>Banco de Dados</h3>
-                        <p>Modelagem de dados e linguagem SQL.</p>
-                    </li>
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Desenvolvimento Web
+                                </h3>
 
-                    <li class="cartao">
-                        <h3>Infraestrutura</h3>
-                        <p>Redes de computadores e suporte técnico.</p>
-                    </li>
-                </ul>
+                                <p class="card-text">
+                                    HTML e criação de páginas para a internet.
+                                </p>
+                            </div>
+
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <article class="card cartao h-100">
+
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Programação
+                                </h3>
+
+                                <p class="card-text">
+                                    Java, Programação Orientada a Objetos e Python.
+                                </p>
+                            </div>
+
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <article class="card cartao h-100">
+
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Banco de Dados
+                                </h3>
+
+                                <p class="card-text">
+                                    Modelagem de dados e linguagem SQL.
+                                </p>
+                            </div>
+
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-3">
+                        <article class="card cartao h-100">
+
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Infraestrutura
+                                </h3>
+
+                                <p class="card-text">
+                                    Redes de computadores e suporte técnico.
+                                </p>
+                            </div>
+
+                        </article>
+                    </div>
+
+                </div>
+
             </div>
         </section>
 
-        <section id="projetos">
+        <!-- PROJETOS -->
+        <section id="projetos" class="py-5">
             <div class="container">
-                <h2>Meus projetos</h2>
+
+                <h2 class="titulo-secao mb-3">Meus projetos</h2>
 
                 <p>
                     Projetos desenvolvidos durante meus estudos,
                     cursos e atividades práticas.
                 </p>
 
-                <div class="galeria">
+                <div class="row g-4 mt-1">
 
-                    <article class="cartao projeto">
-                        <img src="img/projetos/Delta.jpeg"
-                             alt="Imagem do projeto Delta Trigger">
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card cartao h-100">
 
-                        <h3>Delta Trigger</h3>
+                            <img src="img/projetos/Delta.jpeg"
+                                 class="card-img-top imagem-projeto"
+                                 alt="Imagem do projeto Delta Trigger">
 
-                        <p>
-                            Jogo de RPG para console desenvolvido em Java,
-                            utilizando Programação Orientada a Objetos
-                            (POO) e o padrão arquitetural MVC.
-                        </p>
-                    </article>
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Delta Trigger
+                                </h3>
 
-                    <article class="cartao projeto">
-                        <img src="img/projetos/Gestor.jpeg"
-                             alt="Imagem do projeto Gestor Fácil">
+                                <p class="card-text">
+                                    Jogo de RPG para console desenvolvido em Java,
+                                    utilizando Programação Orientada a Objetos
+                                    (POO) e o padrão arquitetural MVC.
+                                </p>
+                            </div>
 
-                        <h3>Gestor Fácil</h3>
+                        </article>
+                    </div>
 
-                        <p>
-                            Site pensado para ajudar microempreendedores
-                            a dar os primeiros passos na organização
-                            de seus negócios.
-                        </p>
-                    </article>
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card cartao h-100">
 
-                    <article class="cartao projeto">
-                        <img src="img/projetos/JogoNasa.jpeg"
-                             alt="Imagem do projeto JogoNASA">
+                            <img src="img/projetos/Gestor.jpeg"
+                                 class="card-img-top imagem-projeto"
+                                 alt="Imagem do projeto Gestor Fácil">
 
-                        <h3>JogoNASA</h3>
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    Gestor Fácil
+                                </h3>
 
-                        <p>
-                            Jogo com temática espacial no qual o desafio
-                            é sobreviver em Marte.
-                        </p>
-                    </article>
+                                <p class="card-text">
+                                    Site pensado para ajudar microempreendedores
+                                    a dar os primeiros passos na organização
+                                    de seus negócios.
+                                </p>
+                            </div>
+
+                        </article>
+                    </div>
+
+                    <div class="col-12 col-md-6 col-lg-4">
+                        <article class="card cartao h-100">
+
+                            <img src="img/projetos/JogoNasa.jpeg"
+                                 class="card-img-top imagem-projeto"
+                                 alt="Imagem do projeto JogoNASA">
+
+                            <div class="card-body">
+                                <h3 class="card-title h5">
+                                    JogoNASA
+                                </h3>
+
+                                <p class="card-text">
+                                    Jogo com temática espacial no qual o desafio
+                                    é sobreviver em Marte.
+                                </p>
+                            </div>
+
+                        </article>
+                    </div>
 
                 </div>
+
             </div>
         </section>
 
-        <section id="aprendizado">
+        <!-- JORNADA DE APRENDIZADO -->
+        <section id="aprendizado" class="py-5">
             <div class="container">
-                <h2>Minha jornada de aprendizado</h2>
+
+                <h2 class="titulo-secao mb-3">
+                    Minha jornada de aprendizado
+                </h2>
 
                 <p>
                     Este portfólio também registra minha evolução
@@ -179,7 +349,8 @@
                     conhecimentos e melhorias ao projeto.
                 </p>
 
-                <ul class="lista-aulas">
+                <ul class="list-unstyled lista-aulas mt-4">
+
                     <li>Aula 01 - Estrutura inicial em HTML.</li>
                     <li>Aula 02 - Organização semântica.</li>
                     <li>Aula 03 - Planejamento e wireframe.</li>
@@ -187,107 +358,184 @@
                     <li>Aula 05 - Formulários HTML.</li>
                     <li>Aula 06 - Introdução ao CSS.</li>
                     <li>Aula 07 - Box Model e Flexbox.</li>
+                    <li>Aula 08 - Bootstrap.</li>
+
                 </ul>
+
             </div>
         </section>
 
-        <section id="contato">
+        <!-- CONTATO -->
+        <section id="contato" class="py-5">
             <div class="container">
-                <h2>Entre em contato</h2>
+
+                <h2 class="titulo-secao mb-3">
+                    Entre em contato
+                </h2>
 
                 <p>
                     Tem alguma dúvida, sugestão ou interesse em conversar
                     sobre tecnologia e projetos? Envie uma mensagem.
                 </p>
 
-                <form method="post">
+                <div class="alert alert-info alerta-contato" role="alert">
+                    Este formulário é demonstrativo. O envio de mensagens
+                    ainda não está conectado a um servidor.
+                </div>
+
+                <form method="post" class="formulario-contato">
 
                     <fieldset>
-                        <legend>Formulário de contato</legend>
+                        <legend class="legenda-formulario">
+                            Formulário de contato
+                        </legend>
 
-                        <div>
-                            <label for="nome">Nome completo</label>
-                            <input type="text" id="nome" name="nome"
-                                   required minlength="3">
+                        <div class="row g-3">
+
+                            <div class="col-12 col-md-6">
+                                <label for="nome" class="form-label">
+                                    Nome completo
+                                </label>
+
+                                <input type="text"
+                                       class="form-control"
+                                       id="nome"
+                                       name="nome"
+                                       required
+                                       minlength="3">
+                            </div>
+
+                            <div class="col-12 col-md-6">
+                                <label for="email" class="form-label">
+                                    E-mail
+                                </label>
+
+                                <input type="email"
+                                       class="form-control"
+                                       id="email"
+                                       name="email"
+                                       required>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="assunto" class="form-label">
+                                    Assunto
+                                </label>
+
+                                <select id="assunto"
+                                        name="assunto"
+                                        class="form-select"
+                                        required>
+
+                                    <option value="">
+                                        Selecione um assunto
+                                    </option>
+
+                                    <option value="projetos">Projetos</option>
+                                    <option value="tecnologia">Tecnologia</option>
+                                    <option value="oportunidades">Oportunidades</option>
+                                    <option value="outros">Outros assuntos</option>
+
+                                </select>
+                            </div>
+
+                            <div class="col-12">
+                                <label for="mensagem" class="form-label">
+                                    Mensagem
+                                </label>
+
+                                <textarea id="mensagem"
+                                          name="mensagem"
+                                          class="form-control"
+                                          rows="5"
+                                          minlength="10"
+                                          maxlength="500"
+                                          required></textarea>
+                            </div>
+
+                            <div class="col-12">
+                                <button type="submit" class="btn btn-primary">
+                                    Enviar mensagem
+                                </button>
+                            </div>
+
                         </div>
 
-                        <div>
-                            <label for="email">E-mail</label>
-                            <input type="email" id="email" name="email"
-                                   required>
-                        </div>
-
-                        <div>
-                            <label for="assunto">Assunto</label>
-
-                            <select id="assunto" name="assunto" required>
-                                <option value="">Selecione um assunto</option>
-                                <option value="projetos">Projetos</option>
-                                <option value="tecnologia">Tecnologia</option>
-                                <option value="oportunidades">Oportunidades</option>
-                                <option value="outros">Outros assuntos</option>
-                            </select>
-                        </div>
-
-                        <div>
-                            <label for="mensagem">Mensagem</label>
-                            <textarea id="mensagem" name="mensagem"
-                                      rows="5" minlength="10"
-                                      maxlength="500" required></textarea>
-                        </div>
-
-                        <button type="submit">Enviar mensagem</button>
                     </fieldset>
 
                 </form>
+
             </div>
         </section>
 
     </main>
 
-    <footer>
+    <!-- RODAPÉ -->
+    <footer class="py-4">
         <div class="container">
 
-            <div class="rodape-coluna">
-                <h3>Luiz Guilherme</h3>
-                <p>Estudante de tecnologia e desenvolvedor em formação.</p>
+            <div class="row g-4">
+
+                <div class="col-12 col-md-4">
+                    <div class="rodape-coluna">
+                        <h2 class="h5">Luiz Guilherme</h2>
+
+                        <p>
+                            Estudante de tecnologia e desenvolvedor em formação.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="rodape-coluna">
+                        <h2 class="h5">Navegação</h2>
+
+                        <ul class="list-unstyled">
+                            <li><a href="#sobre">Sobre mim</a></li>
+                            <li><a href="#projetos">Projetos</a></li>
+                            <li><a href="#aprendizado">Aprendizado</a></li>
+                            <li><a href="#contato">Contato</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="col-12 col-md-4">
+                    <div class="rodape-coluna">
+                        <h2 class="h5">Meus perfis</h2>
+
+                        <ul class="list-unstyled">
+                            <li>
+                                <a href="https://github.com/Guivilhena2005"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    GitHub
+                                </a>
+                            </li>
+
+                            <li>
+                                <a href="https://linkedin.com/in/luizguilhermevilhena"
+                                   target="_blank"
+                                   rel="noopener noreferrer">
+                                    LinkedIn
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+
             </div>
 
-            <div class="rodape-coluna">
-                <h3>Navegação</h3>
-                <ul>
-                    <li><a href="#sobre">Sobre mim</a></li>
-                    <li><a href="#projetos">Projetos</a></li>
-                    <li><a href="#aprendizado">Aprendizado</a></li>
-                    <li><a href="#contato">Contato</a></li>
-                </ul>
-            </div>
-
-            <div class="rodape-coluna">
-                <h3>Meus perfis</h3>
-                <ul>
-                    <li>
-                        <a href="https://github.com/Guivilhena2005"
-                           target="_blank" rel="noopener noreferrer">
-                            GitHub
-                        </a>
-                    </li>
-
-                    <li>
-                        <a href="https://linkedin.com/in/luizguilhermevilhena"
-                           target="_blank" rel="noopener noreferrer">
-                            LinkedIn
-                        </a>
-                    </li>
-                </ul>
-            </div>
+            <p class="copyright text-center mb-0 mt-4 pt-3">
+                &copy; 2026 Luiz Guilherme. Portfólio pessoal.
+            </p>
 
         </div>
-
-        <p class="copyright">
-            &copy; 2026 Luiz Guilherme. Portfólio pessoal.
-        </p>
     </footer>
+
+    <!-- JavaScript do Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+            integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+            crossorigin="anonymous"></script>
 
 </body>
 </html>
