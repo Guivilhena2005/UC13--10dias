@@ -1,108 +1,298 @@
 
-/* CORES DO SITE */
+/* ===== CORES DO SITE ===== */
+
 :root {
-    --cor-primaria: #2563EB;
+    --cor-primaria: #3B82F6;
     --cor-secundaria: #172554;
     --cor-fundo: #0F172A;
-    --cor-destaque: #1E293B;
+    --cor-cartao: #1E293B;
+    --cor-borda: #334155;
     --cor-texto: #E2E8F0;
 }
 
-/* CONFIGURAÇÃO GERAL */
+
+/* ===== CONFIGURAÇÃO GERAL ===== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
     font-family: Arial, sans-serif;
     background-color: var(--cor-fundo);
     color: var(--cor-texto);
-    margin: 0;
+    line-height: 1.6;
 }
 
-/* CABEÇALHO */
-header {
-    background-color: var(--cor-secundaria);
-    color: white;
-    text-align: center;
-    padding: 25px;
-}
-
-/* MENU */
-nav a {
-    color: white;
-    text-decoration: none;
-    margin: 10px;
-    font-weight: bold;
-}
-
-/* LINKS */
-a {
-    color: var(--cor-primaria);
-}
-
-/* CONTEÚDO */
-main {
-    padding: 20px;
-}
-
-section {
-    background-color: var(--cor-destaque);
-    padding: 20px;
-    margin-bottom: 20px;
-    border-radius: 8px;
-}
-
-/* TÍTULOS */
-h1, h2, h3 {
-    font-family: Arial, sans-serif;
-}
-
-h2 {
-    color: var(--cor-primaria);
-}
-
-/* PROJETOS */
-.projeto {
-    background-color: var(--cor-secundaria);
-    padding: 15px;
-    margin-bottom: 15px;
-    border-radius: 8px;
-}
-
-.projeto h3 {
-    color: var(--cor-primaria);
-}
-
-/* IMAGENS */
 img {
     max-width: 100%;
     height: auto;
-    border-radius: 8px;
 }
 
-/* FORMULÁRIO */
-#contato input,
-#contato select,
-#contato textarea {
-    background-color: var(--cor-fundo);
-    color: var(--cor-texto);
-    padding: 10px;
-    margin: 8px 0;
-    border: 1px solid var(--cor-primaria);
-    border-radius: 5px;
+
+/* ===== CONTAINER ===== */
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 16px;
 }
 
-/* BOTÃO */
-button {
-    background-color: var(--cor-primaria);
+
+/* ===== CABEÇALHO ===== */
+
+header {
+    background-color: var(--cor-secundaria);
+    padding: 16px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+}
+
+.marca h1 {
     color: white;
-    padding: 12px 20px;
-    border: none;
-    border-radius: 5px;
+}
+
+.marca p {
+    color: #BFDBFE;
+}
+
+nav ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    list-style: none;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
     font-weight: bold;
 }
 
-/* RODAPÉ */
+
+/* ===== SEÇÕES ===== */
+
+main section {
+    padding: 48px 0;
+}
+
+section h2 {
+    color: var(--cor-primaria);
+    margin-bottom: 20px;
+}
+
+section p {
+    margin-bottom: 12px;
+}
+
+
+/* ===== HERO ===== */
+
+.hero {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 32px;
+}
+
+.hero-texto,
+.hero-imagem {
+    flex: 1 1 300px;
+    min-width: 0;
+}
+
+.hero-texto h2 {
+    font-size: 32px;
+}
+
+.hero-texto p {
+    margin: 12px 0 20px;
+}
+
+.destaque {
+    color: var(--cor-primaria);
+    font-weight: bold;
+}
+
+.hero-texto a {
+    display: inline-block;
+    background-color: var(--cor-primaria);
+    color: white;
+    text-decoration: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+}
+
+.hero-imagem img {
+    border-radius: 16px;
+    border: 1px solid var(--cor-borda);
+}
+
+.hero-imagem p {
+    color: #94A3B8;
+    font-size: 14px;
+    margin-top: 8px;
+}
+
+
+/* ===== CARTÕES ===== */
+
+.cartoes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    list-style: none;
+    padding-left: 0;
+    margin-top: 24px;
+}
+
+.cartao {
+    flex: 1 1 240px;
+    background-color: var(--cor-cartao);
+    border: 1px solid var(--cor-borda);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.cartao h3 {
+    color: var(--cor-primaria);
+    margin-bottom: 10px;
+}
+
+
+/* ===== PROJETOS ===== */
+
+.galeria {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+}
+
+.projeto {
+    flex: 1 1 280px;
+    min-width: 0;
+}
+
+.projeto img {
+    width: 100%;
+    border-radius: 8px;
+    margin-bottom: 12px;
+}
+
+
+/* ===== JORNADA DE APRENDIZADO ===== */
+
+.lista-aulas {
+    padding-left: 24px;
+    margin-top: 16px;
+}
+
+.lista-aulas li {
+    margin-bottom: 8px;
+}
+
+
+/* ===== FORMULÁRIO ===== */
+
+form {
+    max-width: 600px;
+    margin-top: 24px;
+}
+
+fieldset {
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+legend {
+    color: var(--cor-primaria);
+    padding: 0 8px;
+    font-weight: bold;
+}
+
+form div {
+    margin-bottom: 16px;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+input,
+select,
+textarea {
+    width: 100%;
+    padding: 10px 12px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 8px;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font: inherit;
+}
+
+textarea {
+    resize: vertical;
+}
+
+button {
+    padding: 12px 24px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--cor-primaria);
+    color: white;
+    font: inherit;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+/* ===== RODAPÉ ===== */
+
 footer {
     background-color: var(--cor-secundaria);
+    padding: 32px 0;
+}
+
+footer .container {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.rodape-coluna {
+    flex: 1 1 200px;
+}
+
+.rodape-coluna h3 {
     color: white;
+    margin-bottom: 12px;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer a {
+    color: #BFDBFE;
+    text-decoration: none;
+}
+
+.copyright {
     text-align: center;
-    padding: 20px;
+    border-top: 1px solid var(--cor-borda);
+    margin-top: 24px;
+    padding: 20px 16px 0;
 }

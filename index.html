@@ -14,222 +14,279 @@
 <body>
 
     <header>
-        <h1>Luiz Guilherme</h1>
-        <p>Estudante de tecnologia e desenvolvedor em formação.</p>
+        <div class="container">
+            <div class="marca">
+                <h1>Luiz Guilherme</h1>
+                <p>Desenvolvedor em formação</p>
+            </div>
 
-        <nav>
-            <ul>
-                <li><a href="#sobre">Sobre mim</a></li>
-                <li><a href="#formacao">Formação</a></li>
-                <li><a href="#conhecimentos">Conhecimentos</a></li>
-                <li><a href="#projetos">Projetos</a></li>
-                <li><a href="#aprendizado">Aprendizado</a></li>
-                <li><a href="#contato">Contato</a></li>
-            </ul>
-        </nav>
+            <nav>
+                <ul>
+                    <li><a href="#sobre">Sobre</a></li>
+                    <li><a href="#formacao">Formação</a></li>
+                    <li><a href="#conhecimentos">Conhecimentos</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
     <main>
 
         <section id="sobre">
-            <h2>Sobre mim</h2>
+            <div class="container hero">
 
-            <p>
-                Olá! Meu nome é Luiz Guilherme. Sou estudante de
-                Análise e Desenvolvimento de Sistemas e Técnico em
-                Informática.
-            </p>
+                <div class="hero-texto">
+                    <p class="destaque">Bem-vindo ao meu portfólio</p>
 
-            <p>
-                Tenho interesse por tecnologia, desenvolvimento de
-                software e infraestrutura. Gosto de aprender na
-                prática, desenvolver projetos e explorar novas
-                ferramentas e tecnologias.
-            </p>
+                    <h2>Transformando aprendizado em projetos.</h2>
+
+                    <p>
+                        Olá! Sou Luiz Guilherme, estudante de Análise e
+                        Desenvolvimento de Sistemas e Técnico em Informática.
+                    </p>
+
+                    <p>
+                        Tenho interesse por desenvolvimento de software,
+                        programação e infraestrutura. Aqui compartilho
+                        alguns projetos e minha evolução na área de tecnologia.
+                    </p>
+
+                    <a href="#projetos">Conheça meus projetos</a>
+                </div>
+
+                <div class="hero-imagem">
+                    <img src="img/projetos/JogoNasa.jpeg"
+                         alt="Arte do JogoNASA, projeto com temática de sobrevivência em Marte">
+                    <p>Um dos projetos desenvolvidos durante meus estudos.</p>
+                </div>
+
+            </div>
         </section>
 
         <section id="formacao">
-            <h2>Formação</h2>
+            <div class="container">
+                <h2>Formação</h2>
 
-            <article>
-                <h3>Análise e Desenvolvimento de Sistemas</h3>
-                <p>Graduação em andamento na UNA.</p>
-            </article>
+                <div class="cartoes">
+                    <article class="cartao">
+                        <h3>Análise e Desenvolvimento de Sistemas</h3>
+                        <p>Graduação em andamento na UNA.</p>
+                    </article>
 
-            <article>
-                <h3>Técnico em Informática</h3>
-                <p>Formação técnica pelo SENAC.</p>
-            </article>
+                    <article class="cartao">
+                        <h3>Técnico em Informática</h3>
+                        <p>Formação técnica pelo SENAC.</p>
+                    </article>
+                </div>
+            </div>
         </section>
 
         <section id="conhecimentos">
-            <h2>Conhecimentos e estudos</h2>
+            <div class="container">
+                <h2>Conhecimentos e estudos</h2>
 
-            <p>
-                Estou desenvolvendo meus conhecimentos em diferentes
-                áreas da tecnologia, principalmente:
-            </p>
+                <p>
+                    Estou desenvolvendo conhecimentos em diferentes
+                    áreas da tecnologia:
+                </p>
 
-            <ul>
-                <li>HTML e desenvolvimento web</li>
-                <li>Java e Programação Orientada a Objetos</li>
-                <li>Python e desenvolvimento backend</li>
-                <li>Banco de dados e SQL</li>
-                <li>Redes de computadores</li>
-                <li>Infraestrutura e suporte técnico</li>
-            </ul>
+                <ul class="cartoes">
+                    <li class="cartao">
+                        <h3>Desenvolvimento Web</h3>
+                        <p>HTML e criação de páginas para a internet.</p>
+                    </li>
+
+                    <li class="cartao">
+                        <h3>Programação</h3>
+                        <p>Java, Programação Orientada a Objetos e Python.</p>
+                    </li>
+
+                    <li class="cartao">
+                        <h3>Banco de Dados</h3>
+                        <p>Modelagem de dados e linguagem SQL.</p>
+                    </li>
+
+                    <li class="cartao">
+                        <h3>Infraestrutura</h3>
+                        <p>Redes de computadores e suporte técnico.</p>
+                    </li>
+                </ul>
+            </div>
         </section>
 
         <section id="projetos">
-            <h2>Meus projetos</h2>
-
-            <p>
-                Alguns projetos desenvolvidos durante meus estudos,
-                cursos e atividades práticas.
-            </p>
-
-            <article class="projeto">
-                <h3>Delta Trigger</h3>
-
-                <img src="img/projetos/Delta.jpeg"
-                     alt="Imagem do projeto Delta Trigger"
-                     width="600"
-                     height="400">
+            <div class="container">
+                <h2>Meus projetos</h2>
 
                 <p>
-                    Jogo de RPG para console desenvolvido em Java,
-                    utilizando Programação Orientada a Objetos (POO)
-                    e o padrão arquitetural MVC.
+                    Projetos desenvolvidos durante meus estudos,
+                    cursos e atividades práticas.
                 </p>
-            </article>
 
-            <article class="projeto">
-                <h3>Gestor Fácil</h3>
+                <div class="galeria">
 
-                <img src="img/projetos/Gestor.jpeg"
-                     alt="Imagem do projeto Gestor Fácil"
-                     width="600"
-                     height="400">
+                    <article class="cartao projeto">
+                        <img src="img/projetos/Delta.jpeg"
+                             alt="Imagem do projeto Delta Trigger">
 
-                <p>
-                    Site pensado para ajudar microempreendedores
-                    a dar os primeiros passos na organização
-                    de seus negócios.
-                </p>
-            </article>
+                        <h3>Delta Trigger</h3>
 
-            <article class="projeto">
-                <h3>JogoNASA</h3>
+                        <p>
+                            Jogo de RPG para console desenvolvido em Java,
+                            utilizando Programação Orientada a Objetos
+                            (POO) e o padrão arquitetural MVC.
+                        </p>
+                    </article>
 
-                <img src="img/projetos/JogoNasa.jpeg"
-                     alt="Imagem do jogo JogoNASA"
-                     width="600"
-                     height="400">
+                    <article class="cartao projeto">
+                        <img src="img/projetos/Gestor.jpeg"
+                             alt="Imagem do projeto Gestor Fácil">
 
-                <p>
-                    Jogo com temática espacial no qual o desafio
-                    é sobreviver em Marte.
-                </p>
-            </article>
+                        <h3>Gestor Fácil</h3>
+
+                        <p>
+                            Site pensado para ajudar microempreendedores
+                            a dar os primeiros passos na organização
+                            de seus negócios.
+                        </p>
+                    </article>
+
+                    <article class="cartao projeto">
+                        <img src="img/projetos/JogoNasa.jpeg"
+                             alt="Imagem do projeto JogoNASA">
+
+                        <h3>JogoNASA</h3>
+
+                        <p>
+                            Jogo com temática espacial no qual o desafio
+                            é sobreviver em Marte.
+                        </p>
+                    </article>
+
+                </div>
+            </div>
         </section>
 
         <section id="aprendizado">
-            <h2>Minha jornada de aprendizado</h2>
+            <div class="container">
+                <h2>Minha jornada de aprendizado</h2>
 
-            <p>
-                Este portfólio também funciona como um registro da
-                minha evolução nos estudos. A cada aula, pretendo
-                adicionar novos conhecimentos, atividades e melhorias
-                ao projeto.
-            </p>
+                <p>
+                    Este portfólio também registra minha evolução
+                    nos estudos. A cada aula, acrescento novos
+                    conhecimentos e melhorias ao projeto.
+                </p>
 
-            <ul>
-                <li>Aula 01 - Estrutura inicial em HTML.</li>
-                <li>Aula 02 - Organização semântica da página.</li>
-                <li>Aula 03 - Planejamento e wireframe do portfólio.</li>
-                <li>Aula 04 - Conteúdo, imagens e links.</li>
-                <li>Aula 05 - Formulários HTML.</li>
-                <li>Aula 06 - Introdução ao CSS e estilização.</li>
-            </ul>
+                <ul class="lista-aulas">
+                    <li>Aula 01 - Estrutura inicial em HTML.</li>
+                    <li>Aula 02 - Organização semântica.</li>
+                    <li>Aula 03 - Planejamento e wireframe.</li>
+                    <li>Aula 04 - Conteúdo, imagens e links.</li>
+                    <li>Aula 05 - Formulários HTML.</li>
+                    <li>Aula 06 - Introdução ao CSS.</li>
+                    <li>Aula 07 - Box Model e Flexbox.</li>
+                </ul>
+            </div>
         </section>
 
         <section id="contato">
-            <h2>Entre em contato</h2>
+            <div class="container">
+                <h2>Entre em contato</h2>
 
-            <p>
-                Tem alguma dúvida, sugestão ou interesse em conversar
-                sobre tecnologia e projetos? Utilize o formulário abaixo.
-            </p>
+                <p>
+                    Tem alguma dúvida, sugestão ou interesse em conversar
+                    sobre tecnologia e projetos? Envie uma mensagem.
+                </p>
 
-            <form method="post">
-                <fieldset>
-                    <legend>Formulário de contato</legend>
+                <form method="post">
 
-                    <div>
-                        <label for="nome">Nome completo</label>
-                        <input type="text" id="nome" name="nome"
-                               required minlength="3">
-                    </div>
+                    <fieldset>
+                        <legend>Formulário de contato</legend>
 
-                    <div>
-                        <label for="email">E-mail</label>
-                        <input type="email" id="email" name="email"
-                               required>
-                    </div>
+                        <div>
+                            <label for="nome">Nome completo</label>
+                            <input type="text" id="nome" name="nome"
+                                   required minlength="3">
+                        </div>
 
-                    <div>
-                        <label for="assunto">Assunto</label>
+                        <div>
+                            <label for="email">E-mail</label>
+                            <input type="email" id="email" name="email"
+                                   required>
+                        </div>
 
-                        <select id="assunto" name="assunto" required>
-                            <option value="">Selecione um assunto</option>
-                            <option value="projetos">Projetos</option>
-                            <option value="tecnologia">Tecnologia</option>
-                            <option value="oportunidades">Oportunidades</option>
-                            <option value="outros">Outros assuntos</option>
-                        </select>
-                    </div>
+                        <div>
+                            <label for="assunto">Assunto</label>
 
-                    <div>
-                        <label for="mensagem">Mensagem</label>
-                        <textarea id="mensagem" name="mensagem"
-                                  rows="5" minlength="10"
-                                  maxlength="500" required></textarea>
-                    </div>
+                            <select id="assunto" name="assunto" required>
+                                <option value="">Selecione um assunto</option>
+                                <option value="projetos">Projetos</option>
+                                <option value="tecnologia">Tecnologia</option>
+                                <option value="oportunidades">Oportunidades</option>
+                                <option value="outros">Outros assuntos</option>
+                            </select>
+                        </div>
 
-                    <button type="submit">Enviar mensagem</button>
-                </fieldset>
-            </form>
+                        <div>
+                            <label for="mensagem">Mensagem</label>
+                            <textarea id="mensagem" name="mensagem"
+                                      rows="5" minlength="10"
+                                      maxlength="500" required></textarea>
+                        </div>
 
-            <h3>Outros canais</h3>
+                        <button type="submit">Enviar mensagem</button>
+                    </fieldset>
 
-            <ul>
-                <li>
-                    <a href="https://github.com/Guivilhena2005"
-                       target="_blank" rel="noopener noreferrer">
-                        Meu GitHub
-                    </a>
-                </li>
-
-                <li>
-                    <a href="https://linkedin.com/in/luizguilhermevilhena"
-                       target="_blank" rel="noopener noreferrer">
-                        Meu LinkedIn
-                    </a>
-                </li>
-
-                <li>
-                    <a href="mailto:seuemail@exemplo.com">
-                        Enviar um e-mail
-                    </a>
-                </li>
-            </ul>
+                </form>
+            </div>
         </section>
 
     </main>
 
     <footer>
-        <p>&copy; 2026 Luiz Guilherme. Portfólio pessoal.</p>
-        <p>Desenvolvido durante minha jornada de aprendizado.</p>
+        <div class="container">
+
+            <div class="rodape-coluna">
+                <h3>Luiz Guilherme</h3>
+                <p>Estudante de tecnologia e desenvolvedor em formação.</p>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Navegação</h3>
+                <ul>
+                    <li><a href="#sobre">Sobre mim</a></li>
+                    <li><a href="#projetos">Projetos</a></li>
+                    <li><a href="#aprendizado">Aprendizado</a></li>
+                    <li><a href="#contato">Contato</a></li>
+                </ul>
+            </div>
+
+            <div class="rodape-coluna">
+                <h3>Meus perfis</h3>
+                <ul>
+                    <li>
+                        <a href="https://github.com/Guivilhena2005"
+                           target="_blank" rel="noopener noreferrer">
+                            GitHub
+                        </a>
+                    </li>
+
+                    <li>
+                        <a href="https://linkedin.com/in/luizguilhermevilhena"
+                           target="_blank" rel="noopener noreferrer">
+                            LinkedIn
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <p class="copyright">
+            &copy; 2026 Luiz Guilherme. Portfólio pessoal.
+        </p>
     </footer>
 
 </body>
